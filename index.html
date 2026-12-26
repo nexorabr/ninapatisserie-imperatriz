@@ -1,0 +1,120 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Nina Pâtisserie | Imperatriz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,500;0,600;0,700;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#2a1519;--noite2:#1f0f12;--ambar:#e8a24a;--ambar-t:#8a4f12;--rosa:#e9b4b8;--rosa-t:#8f3a4a;--creme:#fbf1e8;--tinta:#2a1519;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 Figtree,sans-serif;color:var(--tinta);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Cormorant Infant",serif;font-weight:600;line-height:1}
+.w{max-width:1180px;margin:0 auto;padding:0 var(--m)}
+section{padding:72px 0}
+.rot{font:600 12px/1 Figtree;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;background:var(--ambar);color:var(--noite2);font-weight:600;text-decoration:none;border-radius:4px}
+.bt.rs{background:var(--rosa-t);color:#fff}
+header.nav{position:absolute;top:0;left:0;right:0;z-index:5;padding:16px 0;color:#fff}
+header.nav .w{display:flex;justify-content:space-between;align-items:center}
+header.nav b{font:600 24px "Cormorant Infant",serif}
+header.nav a.bt{min-height:40px;padding:0 18px;font-size:15px}
+.topo{background:var(--noite);color:var(--creme);padding:0}
+.topo .grid{display:grid;grid-template-columns:minmax(0,1fr);}
+.topo .foto{aspect-ratio:4/3.6;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 56px}
+.topo h1{font-size:56px;margin-bottom:18px}.topo h1 em{color:var(--ambar);font-style:italic}
+.topo p{max-width:44ch;color:#f0dccf;margin-bottom:26px}
+.topo .bots{display:flex;gap:12px;flex-wrap:wrap}
+.topo .rot{color:var(--ambar)}
+@media(min-width:900px){.topo .grid{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(100vh,820px)}.topo .tx{padding:140px 64px 64px max(var(--m),calc((100vw - 1180px)/2));align-self:center}.topo .foto{aspect-ratio:auto;height:100%}.topo h1{font-size:84px}}
+.faixa{background:var(--ambar);color:var(--noite2);padding:22px 0;text-align:center;font-weight:600}
+.faixa b{font:700 34px "Cormorant Infant",serif;margin-right:8px}
+.vit{background:var(--creme)}
+.vit h2{font-size:46px;margin-bottom:12px}.vit .rot{color:var(--rosa-t)}
+.vit .sub{max-width:52ch;margin-bottom:36px;color:#5a3a3f}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media(min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff;box-shadow:8px 8px 0 var(--rosa);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:1/1}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .cb{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:30px}.card p{color:#5a3a3f;flex:1}.card .bt{margin-top:8px}
+.frase{background:var(--noite2);color:var(--creme);text-align:center}
+.frase p{font:italic 500 38px/1.2 "Cormorant Infant",serif;max-width:20ch;margin:0 auto}
+.frase .rot{color:var(--ambar)}
+@media(min-width:800px){.frase p{font-size:60px;max-width:24ch}}
+.mesa{background:var(--rosa)}
+.mesa .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:center}
+.mesa h2{font-size:46px;margin-bottom:16px}.mesa .rot{color:var(--rosa-t)}.mesa p{margin-bottom:14px;max-width:48ch}
+.mesa .pic img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+@media(min-width:900px){.mesa .grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.galeria h2{font-size:46px;margin-bottom:28px}.galeria .rot{color:var(--rosa-t)}
+.gg{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.g img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+@media(min-width:700px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.casa{background:var(--noite);color:var(--creme)}
+.casa .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:center}
+.casa .rot{color:var(--ambar)}.casa h2{font-size:46px;margin-bottom:16px}.casa p{color:#f0dccf;margin-bottom:12px;max-width:46ch}
+.casa .pic img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+@media(min-width:900px){.casa .grid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
+.dep h2{font-size:46px;margin-bottom:28px}.dep .rot{color:var(--rosa-t)}
+.dg{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}@media(min-width:800px){.dg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+blockquote{background:#fff;padding:26px;border-left:6px solid var(--ambar)}
+blockquote p{font:500 22px/1.35 "Cormorant Infant",serif;margin-bottom:14px}blockquote cite{font-style:normal;font-size:14px;color:#5a3a3f}
+.ped{background:var(--rosa)}.ped h2{font-size:46px;margin-bottom:12px}.ped .rot{color:var(--rosa-t)}
+.ped form{background:var(--creme);padding:24px;max-width:640px;margin-top:24px}
+.ped fieldset{border:0;padding:0;margin-bottom:18px;display:grid;gap:10px}.ped legend{font:600 26px "Cormorant Infant",serif;margin-bottom:12px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;background:#fff;border:2px solid #e3c9c4}
+.ped label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme);border-color:var(--noite)}
+.ped label:has(:focus-visible){outline:3px solid var(--ambar);outline-offset:2px}
+.ped input[type=text]{border:2px solid #e3c9c4;padding:0 14px;margin:8px 0 16px;background:#fff;font-family:inherit}
+.ped [data-msg]{background:#fff;padding:14px;margin-bottom:16px;font-size:15px;color:#5a3a3f}
+.ped form>label{font-weight:600}
+.duv h2{font-size:46px;margin-bottom:24px}.duv .rot{color:var(--rosa-t)}
+details{border-top:1px solid #d9bfb8;max-width:760px}details:last-of-type{border-bottom:1px solid #d9bfb8}
+summary{font:600 24px "Cormorant Infant",serif;padding:8px 0}details p{padding:0 0 18px;color:#5a3a3f}
+.hor{background:var(--noite2);color:var(--creme);padding-bottom:140px}
+.hor .rot{color:var(--ambar)}.hor h2{font-size:46px;margin-bottom:20px}
+.hor .grid{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}@media(min-width:800px){.hor .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #4a2a30}
+.hor a.l{color:var(--ambar)}.hor address{font-style:normal;margin-bottom:16px;color:#f0dccf}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}.fixo .bt{width:100%;box-shadow:0 6px 20px #0006}
+@media(min-width:900px){.fixo{display:none}}
+</style></head><body>
+<header class="nav"><div class="w"><b>Nina</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5599984629479?text=Oi%2C%20Nina%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div></header>
+<main>
+<section class="topo"><div class="grid"><div class="foto"><img src="img/folhado.jpg" alt="Folhados em espiral na vitrine da Nina" data-abre="0"></div>
+<div class="tx"><p class="rot" data-abre="1">Pâtisserie · Imperatriz, MA</p><h1 data-abre="2">Folhado <em>quentinho</em>, mesa posta.</h1><p data-abre="3">Doces, tortinhas e salgados da Nina Pâtisserie, no Centro de Imperatriz. Escolha o que quer e peça pelo WhatsApp.</p>
+<div class="bots" data-cta-topo data-abre="4"><a data-btn class="bt" href="#pedido">Montar meu pedido</a><a data-btn class="bt rs" href="#vitrine">Ver a vitrine</a></div></div></div></section>
+<div class="faixa"><b>4,6</b> no Google, com 598 avaliações</div>
+<section class="vit" id="vitrine"><div class="w"><p class="rot">A vitrine</p><h2>O que você encontra na Nina</h2><p class="sub">As opções mudam de dia para dia. Chame no WhatsApp para saber o que tem hoje e os valores.</p><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/folhado.jpg" alt="Folhados em espiral" loading="lazy"></div><div class="cb"><h3>Folhados em espiral</h3><p>Massa folhada em caracol, dourada, direto da vitrine.</p><a data-btn class="bt" href="https://wa.me/5599984629479?text=Oi%2C%20Nina%21%20Vim%20pelo%20site%20e%20quero%20Folhados%20em%20espiral.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/tortinha-a.jpg" alt="Tortinha de morango" loading="lazy"></div><div class="cb"><h3>Tortinha de morango</h3><p>Base crocante, cobertura escura e morango por cima.</p><a data-btn class="bt" href="https://wa.me/5599984629479?text=Oi%2C%20Nina%21%20Vim%20pelo%20site%20e%20quero%20Tortinha%20de%20morango.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/tortinha-b.jpg" alt="Tortinha dourada" loading="lazy"></div><div class="cb"><h3>Tortinha dourada</h3><p>Tortinha servida no papel, para comer com garfo e faca.</p><a data-btn class="bt" href="https://wa.me/5599984629479?text=Oi%2C%20Nina%21%20Vim%20pelo%20site%20e%20quero%20Tortinha%20dourada.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/prato.jpg" alt="Salgado no prato rosa" loading="lazy"></div><div class="cb"><h3>Salgado no prato rosa</h3><p>Queijo derretido e massa soltinha, servido quente.</p><a data-btn class="bt" href="https://wa.me/5599984629479?text=Oi%2C%20Nina%21%20Vim%20pelo%20site%20e%20quero%20Salgado%20no%20prato%20rosa.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/drinks.jpg" alt="Sucos e drinks" loading="lazy"></div><div class="cb"><h3>Sucos e drinks</h3><p>Copos gelados, com limão e gelo, para acompanhar a mesa.</p><a data-btn class="bt" href="https://wa.me/5599984629479?text=Oi%2C%20Nina%21%20Vim%20pelo%20site%20e%20quero%20Sucos%20e%20drinks.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Mesa de café com doces" loading="lazy"></div><div class="cb"><h3>Mesa de café com doces</h3><p>Xícaras, doces e bolinhos montados na mesa.</p><a data-btn class="bt" href="https://wa.me/5599984629479?text=Oi%2C%20Nina%21%20Vim%20pelo%20site%20e%20quero%20Mesa%20de%20caf%C3%A9%20com%20doces.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="frase"><div class="w"><p class="rot">Nina Pâtisserie</p><p data-palavras>Um lugar bonito e aconchegante para um café com os amigos.</p></div></section>
+<section class="mesa"><div class="w grid"><div><p class="rot">Para juntar a turma</p><h2>Mesa de café com doces</h2><p>Xícaras, guardanapos floridos, bolinhos e doces no meio da mesa. É assim que a Nina aparece nas fotos de quem passou por lá.</p><p>Quer reunir amigas ou família? Conte no WhatsApp quantas pessoas são e pergunte como funciona.</p><a data-btn class="bt rs" href="https://wa.me/5599984629479?text=Oi%2C%20Nina%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20mesa%20de%20caf%C3%A9%20com%20doces%20para%20um%20grupo." target="_blank" rel="noopener">Perguntar sobre a mesa</a></div><div data-entra="foto"><div class="pic"><img src="img/mesa2.jpg" alt="Mesa de café posta com doces e xícaras" loading="lazy"></div></div></div></section>
+<section class="galeria"><div class="w"><p class="rot">Galeria</p><h2>De perto</h2><div class="gg"><div class="g g0" data-entra="foto"><div class="pic"><img src="img/folhado2.jpg" alt="Folhados na vitrine" loading="lazy"></div></div><div class="g g1" data-entra="foto"><div class="pic"><img src="img/tortinha-c.jpg" alt="Tortinha de morango no prato" loading="lazy"></div></div><div class="g g2" data-entra="foto"><div class="pic"><img src="img/mesa3.jpg" alt="Cantinho da mesa de café" loading="lazy"></div></div><div class="g g3" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Nina à noite" loading="lazy"></div></div></div></div></section>
+<section class="casa"><div class="w grid"><div><p class="rot">A casa</p><h2>Na R. Godofredo Viana</h2><p>A Nina fica no Centro de Imperatriz, numa esquina com toldo claro e cortinas, bem iluminada à noite.</p><p>O pedido é feito no balcão. Dá para passar por lá ou combinar tudo antes pelo WhatsApp.</p></div><div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Nina Pâtisserie à noite" loading="lazy"></div></div></div></section>
+<section class="dep"><div class="w"><p class="rot">No Google</p><h2>Quem deu 5 estrelas</h2><div class="dg">
+<blockquote><p>Excelente atendimento, ambiente maravilhoso, comida muito gostosa 💜</p><cite>Beatriz A., no Google</cite></blockquote>
+<blockquote><p>Ótimo ambiente, a proposta é diferente e entrega bastante em ambientação, ótimo lugar para fotos, bem agradável para um café e conversar com os amigos, os bolos são ótimos, recomendo também os croissants, tanto os doces quanto os salgados são ótimos.</p><cite>Hiago R., no Google</cite></blockquote></div></div></section>
+<section class="ped" id="pedido"><div class="w"><p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2><p>Marque o que quer e a mensagem sai pronta no WhatsApp.</p>
+<form data-pedido="5599984629479" data-oi="Oi, Nina! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>Escolha</legend><label><input type="checkbox" value="folhados" checked>folhados</label><label><input type="checkbox" value="tortinhas">tortinhas</label><label><input type="checkbox" value="salgados">salgados</label><label><input type="checkbox" value="sucos e drinks">sucos e drinks</label><label><input type="checkbox" value="mesa de café com doces">mesa de café com doces</label></fieldset><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Nina! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="bt" href="https://wa.me/5599984629479" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp. A Nina responde com as opções do dia.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores são passados pelo WhatsApp, de acordo com o que você escolher.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>As opções são sempre as mesmas?</summary><p>As opções variam de dia para dia. Pergunte no WhatsApp o que tem hoje.</p></details>
+<details><summary>Que horas abre?</summary><p>De segunda a sábado, das 9h às 21h. Domingo fechado.</p></details>
+<details><summary>Posso ir até aí?</summary><p>Pode. A Nina fica na R. Godofredo Viana, 152, Centro, Imperatriz.</p></details></div></section>
+<section class="hor"><div class="w grid"><div><p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2><address>R. Godofredo Viana, 152 - Centro<br>Imperatriz - MA, 65900-100</address><a class="l" href="https://maps.google.com/?cid=16351847131047310315" target="_blank" rel="noopener">Ver no Google Maps</a><p style="margin-top:16px"><a class="l" href="https://instagram.com/ninapatisserieitz" target="_blank" rel="noopener">@ninapatisserieitz</a></p></div>
+<ul><li><span>Segunda a sexta</span><span>9h às 21h</span></li><li><span>Sábado</span><span>9h às 21h</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div></section>
+</main>
+<div class="fixo" id="fixo"><a data-btn class="bt" href="https://wa.me/5599984629479?text=Oi%2C%20Nina%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener("scroll",()=>document.getElementById("fixo").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
